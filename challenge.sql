@@ -1,0 +1,2 @@
+--- Queries in SQLite Coding Challenge_1.sql page
+--I set up that page to connect the SQLite server instead of this one
